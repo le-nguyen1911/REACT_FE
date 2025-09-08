@@ -1,0 +1,19 @@
+.btnitem {
+    width: 50px;
+    height: 20px;
+    margin-left: 20px;
+}
+#btn1 {
+    background-color: aliceblue;
+}
+#btn2 {
+    background-color: rgb(255, 0, 0);
+}
+#btn3 {
+    background-color: rgb(0, 0, 0);
+}
+#btn4 {
+    background-color: rgb(169, 170, 170);
+}#btn5 {
+    background-color: rgb(97, 97, 97);
+}

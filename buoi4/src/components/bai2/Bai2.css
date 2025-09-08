@@ -1,0 +1,9 @@
+.btn {
+    height: 300px;
+    width: 300px;
+    background-color: red;
+    text-align: center;
+}
+.btn.active {
+    background-color: blue;
+}

@@ -1,0 +1,26 @@
+.btnb1 {
+    height: 55px;
+    width: 150px;
+    outline: none;
+    border-radius: 50px;
+    background-color: rgb(187, 224, 248);
+    margin: 10px;
+    position: relative;
+    padding: 10px;
+}
+#circle {
+    height: 50px;
+    width: 50px;
+    background-color: rgb(2, 137, 255);
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left:1%;
+    transition: 1s;
+}
+#circle.active {
+    position: absolute;
+    top: 0;
+    left: 65%;  
+    pointer-events: none;
+}
