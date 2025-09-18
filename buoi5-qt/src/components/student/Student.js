@@ -16,8 +16,8 @@ const Student = (props) => {
             : {}
         }
       >
-        <span>
-          <button className="btncheck">
+        <span className="bg-#fad0c">
+          <button className="btncheck ">
             {pro.check && <i className="fa-solid fa-check"></i>}
           </button>
           {pro.name}

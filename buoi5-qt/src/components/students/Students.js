@@ -65,13 +65,13 @@ const Students = () => {
   const [input, setInput] = useState("");
   // const [age, setAge] = useState("");
   // const [address, setAddress] = useState("");
-
+  const [active, setActive] = useState(2)   
   const inputvalue = () => {
     if (!input.trim()) return;
     setStudents([
       ...students,
       {
-        id: students.length + 1,
+        id: students.length ===0? 1:students[students.length-1].id +1,
         name: input,
         // age: age,
         // address: address,
@@ -96,12 +96,29 @@ const Students = () => {
   };
   const checkall =()=> {
     setStudents(students.map((item)=>(
-      {...item, check: !item.check}
+      {...item, check: true}
     )))
   }
-  const delall=()=> {
-     const newstudents =[]
-    setStudents(newstudents)
+
+  const del=()=>{
+    setStudents(students.filter((item)=>(
+      item.check !== true
+    )))
+  }
+  const  activeft=()=> {
+    if(active===0){
+      return students.filter((item)=>(
+        item.check === true
+      ))
+    }
+    else if(active===1){
+          return students.filter((item)=>(
+        item.check === false
+      ))
+    }
+  else if(active===2){
+    return students
+  }
   }
   return (
     <div className="todoapp">
@@ -118,13 +135,17 @@ const Students = () => {
           <button className="btnadd" type="submit" onClick={inputvalue}>
             Add
           </button>
+          <button className="checkall" onClick={del}> Xoa</button>
           <button className="checkall" onClick={checkall}>Check all</button>
-          <button className="checkall" onClick={delall}>DEL all</button>
+          <button className="checkall" onClick={() => setActive(0)}>Filter check</button>
+          <button className="checkall" onClick={() => setActive(1)}>Filter no check</button>
+          <button className="checkall" onClick={() => setActive(2)}>No filter</button>
+
 
         </div>
 
         <ul>
-          {students.map((item) => (
+          {activeft().map((item) => (
             <Student
               key={item.id}
               pro={item}

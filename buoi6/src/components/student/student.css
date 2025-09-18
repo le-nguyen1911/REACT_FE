@@ -1,0 +1,27 @@
+li{
+    width: 90%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 50px;
+    line-height: 50px;
+    background-color: white;
+    margin: 0 auto;
+    border-radius: 15px;
+    margin: 20px;
+}
+span{
+    width: 30% !important;
+}
+.check {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: white;
+    border: 1px solid;
+}
+.Dell {
+    border: none;
+    background-color: transparent;
+    font-size: 18px;
+}
